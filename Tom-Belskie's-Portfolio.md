@@ -1,7 +1,7 @@
 # Welcome!
 ## Portfolio Wiki Page
 
-Documentation exercise and examples to follow...
+Documentation exercises and examples to follow...
 
 | Column 1 | Column 2 | Column 3 |
 --- | --- | ---
