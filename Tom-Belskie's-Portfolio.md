@@ -8,3 +8,5 @@ Documentation exercise and examples to follow...
 
 | Title | Title 2 | Title 3 |
 --- | --- | ---
+
+![image]
